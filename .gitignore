@@ -222,8 +222,16 @@ __marimo__/
 # Course runtime lab workspaces & local state (auto-generated during notebook runs)
 lab_*/
 order_service/
+wt-*/
 .claude/
+.mcp_state/
+.mcp.json
+settings.local.json
 *.log
+*.db
+*.sqlite*
+*.pem
+*.key
 .env*
 .DS_Store
 
